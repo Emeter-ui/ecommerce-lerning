@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | E-commerce product page</title>
+  <link rel="stylesheet" href="./main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <header>
+    <div class="left">
+      <div class="hamburger" id="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <div class="header-logo">
+        <img src="./images/logo.svg" alt="">
+      </div>
+
+      
+
+      <div class="links">
+        <a href="">collections</a>
+        <a href="">women</a>
+        <a href="">men</a>
+        <a href="">about</a>
+        <a href="">contact</a>
+      </div>
+
+      <div class="hamburger-links" id="links">
+        <a href="">collections</a>
+        <a href="">women</a>
+        <a href="">men</a>
+        <a href="">about</a>
+        <a href="">contact</a>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="profile-cart">
+        <span class="cart-num">0</span>
+        <div class="cart">
+          <img src="./images/icon-cart.svg" alt="" width="18px">
+          <div class="cart-dialog">
+            <div class="cart-item">
+              <img src="./images/image-product-1-thumbnail.jpg" alt="" width="50px" style="border-radius: 5px;">
+              <p class="cart-item-title">Fall Limited Edition Sneakers</p>
+              <i class="fa-solid fa-trash" id="trash"></i>
+            </div>
+        </div>
+        </div>
+
+        <div class="profile">
+          <img src="./images/image-avatar.png" alt="" width="40px">
+        </div>
+
+      </div>
+    </div>
+
+  </header>
+
+  <main>
+    <div class="products">
+      <div class="product-img" id="product_img">
+        <div class="img-container">
+          
+        </div>
+
+        <div class="img-thumbnails">
+          <!-- <button id="click-1"><img src="./images/image-product-1-thumbnail.jpg" alt="" width="50px"></button>
+          <button id="click-2"><img src="./images/image-product-2-thumbnail.jpg" alt="" width="50px"></button>
+          <button id="click-3"><img src="./images/image-product-3-thumbnail.jpg" alt="" width="50px"></button>
+          <button id="click-4"><img src="./images/image-product-4-thumbnail.jpg" alt="" width="50px"></button> -->
+
+
+        </div>
+
+      </div>
+
+      <div class="product-details">
+        <div class="product-company">
+          <p>SNEAKERS COMPANY</p>
+        </div>
+
+        <div class="product-name">
+          <h1>Fall Limited Edition Sneakers</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt doloribus explicabo omnis, accusantium
+            quae, eius voluptatem recusandae optio nam voluptatibus quod deserunt excepturi illo vel id voluptates
+            repellendus fugit. Officia.</p>
+        </div>
+
+        <div class="product-price">
+          <h1>$125.00</h1>
+          <p>$250.00</p>
+        </div>
+
+        <div class="product-add">
+          <div class="counter">
+            <button id="minus">−</button>
+            <span id="count">0</span>
+            <button id="plus">+</button>
+          </div>
+
+          <div class="add-cart" id="add_cart">
+            <img src="./images/icon-cart.svg" alt="" width="15px">
+            <span>Add to cart</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+  <div id="close">&times;</div>
+  <img id="lb-img" src="" alt="" />
+</div>
+
+
+
+
+
+  <!-- <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer> -->
+
+  
+</body>
+<script src="./app.js"></script>
+</html>
